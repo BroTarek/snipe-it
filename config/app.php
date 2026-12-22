@@ -6,6 +6,7 @@ use App\Helpers\StorageHelper;
 use App\Providers\AppServiceProvider;
 use App\Providers\BladeServiceProvider;
 use App\Providers\BreadcrumbsServiceProvider;
+use App\Providers\CqrsServiceProvider;
 use App\Providers\LivewireServiceProvider;
 use App\Providers\RouteServiceProvider;
 use App\Providers\SamlServiceProvider;
@@ -510,6 +511,7 @@ return [
         * Custom Service Providers...
         */
         BladeServiceProvider::class,
+        CqrsServiceProvider::class,
         LivewireServiceProvider::class,
         SamlServiceProvider::class,
         BreadcrumbsServiceProvider::class,
